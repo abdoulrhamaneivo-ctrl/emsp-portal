@@ -279,7 +279,7 @@ python3 -m pytest tests/ -q
 Comptes de démonstration (mot de passe `DemoEmsp2026`, adresse `@demo.emsp.ci`) :
 `brouillon` (1/7), `presque` (4/7, 0/10 pièces), `soumis` (10/10),
 `convoque`, `admis` (LNUM), `refuse` (motif interne invisible).
-Admins de démo : `admin@emsp.ci` / `directeur@emsp.ci` (`AdminEmsp2026`).
+Admins de démo : comptes de test créés localement, identifiants non publiés dans ce dépôt.
 
 ## 9. Environnement, déploiement
 

@@ -105,7 +105,7 @@ PAGES_PROTEGEES = [
 ]
 
 COMPTES = {
-    "admin": ["admin@emsp.ci", "AdminEmsp2026"],
+    "admin": [os.environ.get("EMSP_DEMO_ADMIN_EMAIL", ""), os.environ.get("EMSP_DEMO_ADMIN_PASSWORD", "")],
     "soumis": ["soumis@demo.emsp.ci", "DemoEmsp2026"],
     "presque": ["presque@demo.emsp.ci", "DemoEmsp2026"],
     "brouillon": ["brouillon@demo.emsp.ci", "DemoEmsp2026"],

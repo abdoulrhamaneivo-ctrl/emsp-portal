@@ -171,33 +171,7 @@ Puis <http://localhost:8000/>. Contrôle de santé : `GET /health`.
 
 ## Jeu de démonstration
 
-Une commande crée des dossiers à **tous les stades** du parcours, avec de vrais PDF,
-pour tester l'administration sans remplir sept formulaires.
-
-```bash
-cd backend
-python3 seed_demo.py            # crée ce qui manque
-python3 seed_demo.py --reset    # supprime puis recrée
-```
-
-| Compte | Mot de passe | État | Ce qu'il permet de vérifier |
-|---|---|---|---|
-| `brouillon@demo.emsp.ci` | `DemoEmsp2026` | brouillon, 1/7 | le formulaire vide, la reprise |
-| `presque@demo.emsp.ci` | `DemoEmsp2026` | brouillon, 5/7, 0/10 pièces | le blocage « 10 pièces manquantes » |
-| `soumis@demo.emsp.ci` | `DemoEmsp2026` | dossier soumis, 10/10 | la liste admin, le suivi |
-| `convoque@demo.emsp.ci` | `DemoEmsp2026` | composition programmée | la page convocation + le PDF officiel |
-| `admis@demo.emsp.ci` | `DemoEmsp2026` | **admis** (LNUM — Logistique et Numérique) | la page Résultat célébratoire |
-| `refuse@demo.emsp.ci` | `DemoEmsp2026` | non retenu | le refus, et le motif **invisible** du candidat |
-| `admin@emsp.ci` | `AdminEmsp2026` | administration | toutes les soumissions, décisions, journal |
-| `directeur@emsp.ci` | `AdminEmsp2026` | administration | second compte admin |
-
-Les pièces sont de vrais PDF lisibles, déposés dans
-`backend/storage/candidats/CDT_XXXX/<type>/`. Les comptes de démo sont
-reconnaissables à leur adresse `@demo.emsp.ci` (et `admin@emsp.ci`).
-
-Ces identifiants sont réservés au développement et à la démonstration. Le
-script sans option crée uniquement les dossiers absents et conserve les comptes
-déjà présents.
+Un jeu de données de démonstration peut être généré localement pour tester le parcours candidat et l’administration. Les identifiants de démonstration ne sont pas publiés dans ce dépôt : créez vos propres comptes de test en local et ne réutilisez jamais ces mots de passe en production.
 
 ## Courriels transactionnels Brevo
 
