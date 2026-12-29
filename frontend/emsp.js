@@ -133,7 +133,7 @@
       if (icon) icon.textContent = dark ? "☀" : "☾";
       if (label) label.textContent = dark ? "Clair" : "Sombre";
     });
-    if (themeMeta) themeMeta.content = dark ? "#0b1510" : "#063e2b";
+    if (themeMeta) themeMeta.content = dark ? "#0b1510" : "#fbfaf6";
   };
   syncThemeControls();
   document.addEventListener("click", (event) => {

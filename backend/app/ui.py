@@ -202,12 +202,12 @@ def _page_template(
     title: str, current_path: str, user: User | None, content: str
 ) -> HTMLResponse:
     return HTMLResponse(f"""<!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{escape(title)}</title>
-    <meta name="theme-color" content="#063e2b" />
+    <meta name="theme-color" content="#fbfaf6" />
     <meta name="description" content="Portail officiel de l’École Multinationale Supérieure des Postes à Abidjan. Découvrez les formations et préparez votre candidature au concours d’entrée." />
     <link rel="icon" href="/assets/emsp-icon.png" type="image/png" sizes="128x128" />
     <link rel="apple-touch-icon" href="/assets/emsp-icon.png" />
@@ -215,8 +215,8 @@ def _page_template(
       (() => {{
         try {{
           const saved = localStorage.getItem('emsp-theme');
-          document.documentElement.dataset.theme = saved === 'light' ? 'light' : 'dark';
-        }} catch (_) {{ document.documentElement.dataset.theme = 'dark'; }}
+          document.documentElement.dataset.theme = saved === 'dark' ? 'dark' : 'light';
+        }} catch (_) {{ document.documentElement.dataset.theme = 'light'; }}
       }})();
     </script>
     <style>
